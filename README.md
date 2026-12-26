@@ -36,8 +36,8 @@ The solution contains two applications that share one backend:
 
 | Environment | URL | Notes |
 |---|---|---|
-| MVC app & API | https://students-manager.azurewebsites.net/ | Deployed from `main` to Azure App Service. The API base is `/api`. |
-| React SPA | https://students-manager-spa-ehfpf6a6ekaddwgw.westeurope-01.azurewebsites.net/ | Uses the API above by default. |
+| React SPA | https://students-manager.website | Fancy new web app |
+| MVC app & API | https://dev.students-manager.website | The inital app |
 
 ## Architecture
 
